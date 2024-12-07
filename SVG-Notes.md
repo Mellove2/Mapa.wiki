@@ -1,1 +1,4 @@
-SVG Notes
+--> what is svg?
+stands for "Scalable Vector Graphics" and defines vector-based graphics in XML format, the graphics are Scalable, and do not lose any quality if they are zoomed or resized
+
+
